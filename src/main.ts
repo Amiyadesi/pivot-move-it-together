@@ -196,8 +196,13 @@ const PULL_RANGE = 120;
 const PULL_MAX = 0.0032;
 const BOT_PULL = 0.6;
 const PLAY_URL = "https://11i.xyz/amiyadesi/pivot";
+// The hosted iuiu player iframes the game without the page's query string, but same-origin
+// document.referrer still carries it, so ?room=CODE and ?level=N work on the share link too.
+const pageParams = new URLSearchParams(location.search);
+const referrerParams = new URLSearchParams(document.referrer ? new URL(document.referrer).search : "");
+const urlParam = (key: string) => pageParams.get(key) ?? referrerParams.get(key);
 // ?level=N (1-based) opens a private practice room that starts on that level.
-const levelParam = new URLSearchParams(location.search).get("level");
+const levelParam = urlParam("level");
 const practiceLevel = levelParam === null ? null : clampLevel(Number(levelParam) - 1);
 function clampLevel(n: number) {
   return Number.isInteger(n) && n >= 0 && n < LEVELS.length ? n : 0;
@@ -1165,8 +1170,7 @@ async function boot() {
   const saved = await game.storage.get<typeof save>("progress");
   if (saved.data) save = saved.data;
   refreshTop().catch((err) => console.error("leaderboard fetch failed", err));
-  const params = new URLSearchParams(location.search);
-  await enterRoom(params.get("room") ?? params.get("iuiu_room"));
+  await enterRoom(urlParam("room") ?? urlParam("iuiu_room"));
 }
 
 async function enterRoom(code: string | null) {

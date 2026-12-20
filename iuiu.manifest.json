@@ -41,6 +41,6 @@
   "distribute": {
     "channels": "all_enabled",
     "runPreflight": true,
-    "autoDistribute": true
+    "autoDistribute": false
   }
 }

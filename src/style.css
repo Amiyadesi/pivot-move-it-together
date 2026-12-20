@@ -1,0 +1,15 @@
+html, body { margin: 0; height: 100%; background: #1d1724; overflow: hidden; font-family: "Trebuchet MS", system-ui, sans-serif; }
+canvas { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; }
+#bar { position: fixed; right: 10px; bottom: 10px; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+button { font: inherit; font-weight: 700; font-size: 14px; color: #2b1d14; background: #f3d9a4; border: 3px solid #2b1d14; border-radius: 10px; padding: 6px 12px; box-shadow: 0 3px 0 #2b1d14; cursor: pointer; }
+button:active { transform: translateY(2px); box-shadow: 0 1px 0 #2b1d14; }
+#shout { background: #ff7a59; color: #fff8ec; }
+small { opacity: .7; font-size: 11px; }
+#board { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(360px, 90vw); background: #fff3dc; border: 4px solid #2b1d14; border-radius: 14px; padding: 14px 18px; color: #2b1d14; box-shadow: 0 6px 0 #2b1d14; }
+#board h2 { margin: 0 0 8px; font-size: 20px; }
+#board ol { margin: 0; padding-left: 26px; max-height: 50vh; overflow: auto; }
+#board li { display: flex; gap: 8px; align-items: center; padding: 2px 0; }
+#board li img { width: 22px; height: 22px; border-radius: 50%; }
+#board li b { margin-left: auto; }
+#board li.me { color: #c8443c; }
+#toast { position: fixed; left: 50%; bottom: 64px; transform: translateX(-50%); background: #2b1d14; color: #fff3dc; padding: 8px 14px; border-radius: 10px; font-weight: 700; }

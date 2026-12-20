@@ -1,0 +1,14 @@
+{
+  "name": "PIVOT! Sofa Together",
+  "short_name": "PIVOT! Sofa",
+  "start_url": "/amiyadesi/pivot?utm_source=pwa",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070910",
+  "theme_color": "#0a0a0a",
+  "description": "PIVOT! Sofa Together — Multiplayer Web Game PWA powered by iuiu",
+  "categories": [
+    "games",
+    "entertainment"
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "$schema": "https://11i.xyz/schemas/iuiu-manifest.v1.json",
-  "name": "PIVOT! Sofa Together",
+  "name": "PIVOT! Move It Together",
   "shortName": "PIVOT!",
-  "tagline": "Everyone grabs the same sofa. Get it to the new home before the deposit is gone.",
-  "description": "Moving day, but everyone on the link is holding the same sofa. Grab any spot on it and drag: every player pulls their own corner in real time, so the couch twists, jams in the stairwell and smashes the vases unless your crew agrees on where 'left' is. Shout PIVOT! to coordinate, deliver it to the NEW HOME before the 75-second timer runs out, and keep as much of the $1000 deposit as you can. Solo? Mover Mike and Uncle Dave (who is 'helping') fill the empty slots. Your crew score goes on the global leaderboard.",
+  "tagline": "Everyone on the link grabs the same piece of furniture. Get it home before the deposit is gone.",
+  "description": "Moving day, but everyone on the link is holding the same piece of furniture. Grab any spot on it and drag: every player pulls their own corner in real time, so the sofa twists, the piano jams in the stairwell and the bookshelf smashes the vases unless your crew agrees on where 'left' is. Shout PIVOT! to coordinate. 5 levels (stairwell, zigzag hallway, loading the truck, office move, the spiral), 5 kinds of furniture (sofa, piano, fridge, bookshelf, bed) and a fresh random layout of vases and cardboard boxes every round. Deliver it before the timer runs out and keep as much of the $1000 deposit as you can. Solo? Mover Mike and Uncle Dave (who is 'helping') fill the empty slots, but they only lift while a human does. Your crew score goes on the global leaderboard.",
   "controls": "Mouse or touch: press on the sofa to grab it, drag to pull, release to let go. Space or the PIVOT! button: shout.",
   "genre": "arcade",
   "tags": [
@@ -20,7 +20,17 @@
   "splashBgColor": "#1d1724",
   "assets": {
     "icon": "./public/icon.png",
-    "cover": "./public/cover.png"
+    "cover": "./public/cover.png",
+    "localizedScreenshots": {
+      "en": {
+        "landscape": "./art/store/en_landscape.png",
+        "portrait": "./art/store/en_portrait.png"
+      },
+      "zh": {
+        "landscape": "./art/store/zh_landscape.png",
+        "portrait": "./art/store/zh_portrait.png"
+      }
+    }
   },
   "build": {
     "dir": "./dist",

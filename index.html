@@ -9,18 +9,64 @@
 </head>
 <body>
 <canvas id="game"></canvas>
-<div id="bar">
-<button id="shout">PIVOT! <small>Space</small></button>
-<button id="invite">Invite crew</button>
-<button id="top">Top crews</button>
-<button id="alerts">Alerts</button>
-<button id="login">GitHub sign-in</button>
+<div id="doneBar" hidden>
+  <button id="nextBtn" class="primary">Next level <small>Enter</small></button>
+  <button id="retryBtn">Retry</button>
+  <button id="shareBtn">Share score</button>
 </div>
-<div id="board" hidden>
-<h2>Best moving crews</h2>
-<ol id="rows"></ol>
-<p id="mine"></p>
-<button id="close">Close</button>
+<div id="bar">
+  <button id="shout">PIVOT! <small>Space</small></button>
+  <button id="crewBtn">Crew &amp; levels</button>
+  <button id="invite">Invite crew</button>
+  <button id="top">Top crews</button>
+  <button id="mute" title="Toggle sound (M)" aria-label="Toggle sound">SFX ON</button>
+  <button id="lang" title="Switch language" aria-label="Switch language">中文</button>
+  <button id="login">GitHub sign-in</button>
+</div>
+<div id="crew" class="modal" hidden>
+  <div class="modalHead">
+    <h2 id="crewTitle">Crew &amp; levels</h2>
+    <button class="iconBtn" id="crewClose" aria-label="Close">×</button>
+  </div>
+  <section>
+    <div class="labelRow"><span id="lblMover">Your mover</span></div>
+    <div class="row">
+      <input id="nick" type="text" maxlength="20" placeholder="Your nickname" autocomplete="off" />
+      <button id="saveProfile">Save</button>
+    </div>
+    <div class="styles" id="styles">
+      <button data-style="pixel">Pixel</button>
+      <button data-style="bot">Bot</button>
+      <button data-style="geometric">Geo</button>
+      <button data-style="cyber">Cyber</button>
+    </div>
+  </section>
+  <section>
+    <div class="labelRow"><span id="lblRoom">Room</span><b id="roomTag">—</b></div>
+    <div class="row">
+      <input id="joinCode" type="text" maxlength="10" placeholder="Room code" autocomplete="off" />
+      <button id="joinBtn">Join</button>
+      <button id="alerts" title="Get notified when friends play">Alerts</button>
+    </div>
+  </section>
+  <section>
+    <div class="labelRow"><span id="lblLevels">Levels</span><small id="hostHint">Host picks level</small></div>
+    <div class="levelGrid" id="levelGrid"></div>
+    <div class="labelRow"><span id="lblFurn">Furniture</span><small id="lblFurnHint">Test any piece</small></div>
+    <div class="furnGrid" id="furnGrid"></div>
+    <div class="row">
+      <button id="restartBtn">Restart round</button>
+      <button id="shuffleBtn">Random furniture</button>
+    </div>
+  </section>
+</div>
+<div id="board" class="modal" hidden>
+  <div class="modalHead">
+    <h2 id="boardTitle">Best moving crews</h2>
+    <button class="iconBtn" id="close" aria-label="Close">×</button>
+  </div>
+  <ol id="rows"></ol>
+  <p id="mine"></p>
 </div>
 <div id="toast" hidden></div>
 <script type="module" src="./src/main.ts"></script>

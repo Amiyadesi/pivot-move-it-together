@@ -3,8 +3,8 @@
   "name": "PIVOT! Move It Together",
   "shortName": "PIVOT!",
   "tagline": "Everyone on the link grabs the same piece of furniture. Get it home before the deposit is gone.",
-  "description": "Moving day, but everyone on the link is holding the same piece of furniture. Grab any spot on it and drag: every player pulls their own corner in real time, so the sofa twists, the piano jams in the stairwell and the bookshelf smashes the vases unless your crew agrees on where 'left' is. Shout PIVOT! to coordinate. 5 levels (stairwell, zigzag hallway, loading the truck, office move, the spiral), 5 kinds of furniture (sofa, piano, fridge, bookshelf, bed) and a fresh random layout of vases and cardboard boxes every round. Deliver it before the timer runs out and keep as much of the $1000 deposit as you can. Solo? Mover Mike and Uncle Dave (who is 'helping') fill the empty slots, but they only lift while a human does. Your crew score goes on the global leaderboard.",
-  "controls": "Mouse or touch: press on the sofa to grab it, drag to pull, release to let go. Space or the PIVOT! button: shout.",
+  "description": "Moving day, but everyone on the link is holding the same piece of furniture. Press and drag anywhere to pull with an elastic rope — grab a corner for spin, or use Q/E. Shout PIVOT! (Space) to heave, scatter boxes, snap Uncle Dave out of sabotage mode, or trigger a SYNC PIVOT! turbo boost (+$60) with friends. 10 themed levels (stairwell, zigzag hallway, loading the truck, office move, the spiral, laundromat, factory floor, pinball lobby, rooftop terrace, grand penthouse), 8 kinds of furniture (sofa, piano, fridge, bookshelf, bed, bathtub, fragile fish tank, arcade cabinet), plus conveyor/wind belts, patrolling Roombas, bouncy bumpers, wet floors, cash tips, and random vases & boxes every round. Built-in English and Chinese UI.",
+  "controls": "Mouse or touch: press & drag anywhere to pull the furniture (grab a corner for more spin). Q/E: rotate while dragging. Space or PIVOT!: heave, stop Uncle Dave, or trigger SYNC PIVOT! with friends. M: mute.",
   "genre": "arcade",
   "tags": [
     "arcade",
